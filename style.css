@@ -232,6 +232,16 @@ ul {
 #tick-svg {
     display: none;
     color: var(--darker-color);
+    height: 55px;
+    width: 55px;
+}
+
+#add-button.change-svg #plus-svg {
+    display: none;
+}
+
+#add-button.change-svg #tick-svg {
+    display: block;
 }
 
 #add-button:hover {
