@@ -58,12 +58,13 @@ logBtn.addEventListener('click', function(event) {
         mainForm.reset();
         addBtn.classList.remove('is-clicked');
         mainForm.classList.remove('appears');
-        setInterval(() => {
+        setTimeout(() => {
             addBtn.classList.add('change-svg');
         }, 1000);
+        
         setTimeout(() => {
             addBtn.classList.remove('change-svg');
-        }, 1500);
+        }, 2500);
         addBtn.setAttribute('aria-expanded', 'false');
     }
 })
