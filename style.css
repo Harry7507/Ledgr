@@ -238,8 +238,14 @@ ul {
     transform : scale(0.5);
 }
 
+@keyframes saved-ani {
+    0% {transform: scale(1);}
+    33% {transform: scale(1.2);}
+    67% {transform: scale(0.8);}
+    100% {transform: scale(1);}
+}
 #add-button.info-saved {
-
+    animation: saved-ani 0.7s ease forwards;
 }
 #add-button.info-saved #plus-svg {
     opacity: 0;
