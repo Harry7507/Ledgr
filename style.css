@@ -238,12 +238,14 @@ ul {
     transform : scale(0.5);
 }
 
-#add-button.change-svg #plus-svg {
+#add-button.info-saved {
+
+}
+#add-button.info-saved #plus-svg {
     opacity: 0;
     transform: scale(0.5);
 }
-
-#add-button.change-svg #tick-svg {
+#add-button.info-saved #tick-svg {
     opacity: 1;
     transform: scale(1);
 }
