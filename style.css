@@ -211,7 +211,7 @@ ul {
 }
 
 #add-button {
-    display: flex;
+    display: grid;
     align-items: center;
     justify-content: center;
     cursor: pointer;
@@ -225,23 +225,27 @@ ul {
     transition: transform var(--button-speed) ease, box-shadow 0.5s ease, scale 0.7s ease;
 }
 
-#plus-svg {
+#add-button svg {
+    grid-area: 1 / 1;   /* places both svg in same grid cell i.e. 1st row 1st column*/
+    width: 55px;
+    height: 55px;
     color: var(--darker-color);
+    transition: opacity 0.25s ease, transform 0.25s ease;
 }
 
 #tick-svg {
-    display: none;
-    color: var(--darker-color);
-    height: 55px;
-    width: 55px;
+    opacity: 0;
+    transform : scale(0.5);
 }
 
 #add-button.change-svg #plus-svg {
-    display: none;
+    opacity: 0;
+    transform: scale(0.5);
 }
 
 #add-button.change-svg #tick-svg {
-    display: block;
+    opacity: 1;
+    transform: scale(1);
 }
 
 #add-button:hover {
