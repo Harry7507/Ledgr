@@ -75,5 +75,6 @@ logBtn.addEventListener('click', function(event) {
             addBtn.classList.remove('info-saved');
         }, 2500);
         addBtn.setAttribute('aria-expanded', 'false');
+        addBtn.focus();
     }
 })
