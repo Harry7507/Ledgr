@@ -62,6 +62,7 @@ logBtn.addEventListener('click', function(event) {
         list.push(transaction);
         localStorage.setItem('transactions', JSON.stringify(list));
         mainForm.reset();
+        dateInput.value = `${year}-${month}-${day}`;
         addBtn.classList.remove('is-clicked');
         mainForm.classList.remove('appears');
         setTimeout(() => {
