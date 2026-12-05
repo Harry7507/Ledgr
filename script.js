@@ -15,6 +15,7 @@ navBtn.addEventListener('click', function() {
 settBtn.addEventListener('click', function() {
     settPanel.classList.add('opens');
     overlay.classList.add('show');
+    settPanel.setAttribute('aria-hidden', false);
 });
 
 overlay.addEventListener('click', function () {
@@ -22,6 +23,7 @@ overlay.addEventListener('click', function () {
     navbar.classList.remove('open');
     settPanel.classList.remove('opens');
     navBtn.setAttribute('aria-expanded', 'false');
+    settPanel.setAttribute('aria-hidden', 'true');
     document.body.style.overflow = "visible";
 });
 
