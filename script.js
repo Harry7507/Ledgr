@@ -15,7 +15,8 @@ navBtn.addEventListener('click', function() {
 settBtn.addEventListener('click', function() {
     settPanel.classList.add('opens');
     overlay.classList.add('show');
-    settPanel.setAttribute('aria-hidden', false);
+    settPanel.setAttribute('aria-hidden', 'false');
+    settBtn.setAttribute('aria-expanded', 'true');
 });
 
 overlay.addEventListener('click', function () {
@@ -24,6 +25,7 @@ overlay.addEventListener('click', function () {
     settPanel.classList.remove('opens');
     navBtn.setAttribute('aria-expanded', 'false');
     settPanel.setAttribute('aria-hidden', 'true');
+    settBtn.setAttribute('aria-expanded', 'false');
     document.body.style.overflow = "visible";
 });
 
