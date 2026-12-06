@@ -9,7 +9,7 @@ navBtn.addEventListener('click', function() {
     overlay.classList.add('show');
     navBtn.setAttribute('aria-expanded', 'true');
     document.body.style.overflow = "hidden";
-    navbar.focus();
+    document.getElementsByClassName('nav-link')[0].focus();
 });
 
 settBtn.addEventListener('click', function() {
