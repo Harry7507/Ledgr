@@ -113,9 +113,6 @@ ul {
 }
 
 #sett-panel {
-    display: flex;
-    justify-content: center;
-    align-items: flex-start;
     position: fixed;
     background-color: #202020;
     height: 72vh;
@@ -158,6 +155,19 @@ ul {
     font-family: 'Montserrat', sans-serif;
     font-variant: small-caps;
     margin-left: 8px;
+}
+
+#sett-heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#sett-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
 }
 
 #overlay {
