@@ -358,19 +358,6 @@ input[type="number"] {
     aspect-ratio: 1 / 1;
 }
 
-#cnf-txt {
-    font-family: 'Montserrat', sans-serif;
-    color: var(--primary-color);
-    font-size: 2.5rem;
-    opacity: 0;
-    transition: all 0.7s ease;
-}
-
-#cnf-txt.appear {
-    opacity: 1;
-    transform: translateY(-120%);
-}
-
 #container {
     display: grid;
     min-height: 70vh;
