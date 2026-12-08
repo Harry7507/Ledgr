@@ -349,13 +349,6 @@ input[type="number"] {
     flex: 1;
 }
 
-#cnf-txt {
-    font-family: 'Montserrat', sans-serif;
-    color: var(--lighter-color);
-    font-size: 2rem;
-    
-}
-
 #log-btn {
     display: flex;
     align-items: center;
@@ -363,6 +356,19 @@ input[type="number"] {
     cursor: pointer;
     height: 100%;
     aspect-ratio: 1 / 1;
+}
+
+#cnf-txt {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--primary-color);
+    font-size: 2.5rem;
+    opacity: 0;
+    transition: all 0.7s ease;
+}
+
+#cnf-txt.appear {
+    opacity: 1;
+    transform: translateY(-120%);
 }
 
 #container {

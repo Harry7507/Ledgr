@@ -35,6 +35,7 @@ const logBtn = document.getElementById('log-btn');
 const amtInput = document.getElementById('amount');
 const category = document.getElementById('category');
 const dateInput = document.getElementById('date');
+const cnfTxt = document.getElementById('cnf-txt');
 
 const today = new Date();
 const year = today.getFullYear();
@@ -72,10 +73,12 @@ logBtn.addEventListener('click', function(event) {
         mainForm.classList.remove('appears');
         setTimeout(() => {
             addBtn.classList.add('info-saved');
+            cnfTxt.classList.add('appear');
         }, 1000);
         
         setTimeout(() => {
             addBtn.classList.remove('info-saved');
+            cnfTxt.classList.remove('appear');
         }, 2500);
         addBtn.setAttribute('aria-expanded', 'false');
         addBtn.focus();
