@@ -349,6 +349,13 @@ input[type="number"] {
     flex: 1;
 }
 
+#cnf-txt {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--lighter-color);
+    font-size: 2rem;
+    
+}
+
 #log-btn {
     display: flex;
     align-items: center;
