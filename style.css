@@ -358,6 +358,21 @@ input[type="number"] {
     aspect-ratio: 1 / 1;
 }
 
+#toast {
+    position: fixed;
+    z-index: 10;
+    right: 0;
+    bottom: 30px;
+    background-color: var(--lighter-color);
+    height: 60px;
+    width: 25vw;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    font-family: 'Montserrat', sans-serif;
+    color: var(--darker-color);
+}
+
 #container {
     display: grid;
     min-height: 70vh;
