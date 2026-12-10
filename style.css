@@ -364,8 +364,8 @@ input[type="number"] {
     right: 0;
     bottom: 30px;
     background-color: #1e1e1e;
-    height: 60px;
-    width: 20vw;
+    height: fit-content;
+    width: fit-content;
     display: flex;
     align-items: center;
     justify-content: flex-start;
@@ -374,10 +374,9 @@ input[type="number"] {
     font-size: 1.3rem;
     font-weight: 400;
     border-radius: 10px;
-    padding-left: 18px;
+    padding: 18px;
     margin: 4px;
-    box-shadow: 3px 3px 0 #5a5a5a;
-    border: 2px solid #454545;
+    border: 1px solid var(--primary-color);
 }
 
 #container {
@@ -573,9 +572,13 @@ input[type="number"] {
     #log-btn {
         padding-left: 9px;
     }
+    #toast {
+        font-size: 1rem;
+        padding: 10px;
+    }
     .box {
         position: relative;
-        border-radius: 10px;
+        border-radius: 8px;
         transition: transform 0.5s ease;
     }
 }
