@@ -75,7 +75,7 @@ logBtn.addEventListener('click', function(event) {
             addBtn.classList.add('info-saved');
             toast.classList.add('appear');
             toast.focus();
-        }, 1000);
+        }, 800);
         setTimeout(() => {
             addBtn.classList.remove('info-saved');
             toast.classList.remove('appear');
