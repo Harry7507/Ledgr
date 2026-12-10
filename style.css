@@ -377,6 +377,12 @@ input[type="number"] {
     padding: 18px;
     margin: 4px;
     border: 1px solid var(--primary-color);
+    transform: translateX(105%);
+    transition: transform 0.7s ease;
+}
+
+#toast.appear {
+    transform: translateX(0);
 }
 
 #container {
