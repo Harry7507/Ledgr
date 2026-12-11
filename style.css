@@ -6,7 +6,7 @@
     --darker-color : #151515;
     --input-height: 72px;
     --input-width: 60vw;
-    --button-speed: 1s;
+    --button-speed: 0.8s;
 }
 
 #box1 { grid-area: box1;}
@@ -358,17 +358,31 @@ input[type="number"] {
     aspect-ratio: 1 / 1;
 }
 
-#cnf-txt {
+#toast {
+    position: fixed;
+    z-index: 10;
+    right: 0;
+    bottom: 30px;
+    background-color: #1e1e1e;
+    height: fit-content;
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
     font-family: 'Montserrat', sans-serif;
-    color: var(--primary-color);
-    font-size: 2.5rem;
-    opacity: 0;
-    transition: all 0.7s ease;
+    color: var(--lighter-color);
+    font-size: 1.3rem;
+    font-weight: 400;
+    border-radius: 10px;
+    padding: 18px;
+    margin: 4px;
+    border: 1px solid var(--primary-color);
+    transform: translateX(105%);
+    transition: transform 0.7s ease;
 }
 
-#cnf-txt.appear {
-    opacity: 1;
-    transform: translateY(-120%);
+#toast.appear {
+    transform: translateX(0);
 }
 
 #container {
@@ -564,9 +578,13 @@ input[type="number"] {
     #log-btn {
         padding-left: 9px;
     }
+    #toast {
+        font-size: 1rem;
+        padding: 10px;
+    }
     .box {
         position: relative;
-        border-radius: 10px;
+        border-radius: 8px;
         transition: transform 0.5s ease;
     }
 }
