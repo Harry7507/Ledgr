@@ -78,9 +78,11 @@ logBtn.addEventListener('click', function(event) {
         }, 800);
         setTimeout(() => {
             addBtn.classList.remove('info-saved');
+        }, 2500);
+        setTimeout(() => {
             toast.classList.remove('appear');
             addBtn.focus();
-        }, 2500);
+        }, 3000);
         addBtn.setAttribute('aria-expanded', 'false');
     }
 })
