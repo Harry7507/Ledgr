@@ -185,13 +185,18 @@ ul {
 }
 
 #toggle-round {
-    position: relative;
-    left: -5px;
+    display: block;
+    transform: translateX(-5px);
     cursor: pointer;
     background-color: var(--lighter-color);
     height: 100%;
     aspect-ratio: 1 / 1;
     border-radius: 999px;
+    transition: transform 0.3s ease;
+}
+
+#toggle-round.clicked {
+    transform: translateX(20px);
 }
 
 #overlay {

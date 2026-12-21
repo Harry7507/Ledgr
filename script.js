@@ -29,6 +29,14 @@ overlay.addEventListener('click', function () {
     document.body.style.overflow = "visible";
 });
 
+const toggleBtn = document.getElementById('toggle-btn');
+const toggleRound = document.getElementById('toggle-round');
+const toggleClk = document.querySelectorAll('toggle-clk');
+
+toggleBtn.addEventListener("click", function() {
+    toggleRound.classList.toggle('clicked');
+});
+
 const addBtn = document.getElementById('add-button');
 const mainForm = document.getElementById('main-form');
 const logBtn = document.getElementById('log-btn');
