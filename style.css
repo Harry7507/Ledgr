@@ -184,6 +184,16 @@ ul {
     border-radius: 99px;
 }
 
+#toggle-round {
+    position: relative;
+    left: -5px;
+    cursor: pointer;
+    background-color: var(--lighter-color);
+    height: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: 999px;
+}
+
 #overlay {
     background-color: rgba(0, 0, 0, 0.5);
     position: fixed;
