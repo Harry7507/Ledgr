@@ -31,10 +31,11 @@ overlay.addEventListener('click', function () {
 
 const toggleBtn = document.getElementById('toggle-btn');
 const toggleRound = document.getElementById('toggle-round');
-const toggleClk = document.querySelectorAll('toggle-clk');
+const isPressed = toggleBtn.getAttribute('aria-pressed') === 'true';
 
 toggleBtn.addEventListener("click", function() {
     toggleRound.classList.toggle('clicked');
+    toggleBtn.setAttribute('aria-pressed', String(!isPressed));
 });
 
 const addBtn = document.getElementById('add-button');
