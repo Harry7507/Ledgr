@@ -3,10 +3,17 @@
     --primary-shadow : rgb(154, 205, 50, 0.5);
     --secondary-color : darkcyan;
     --tertiary-color : violet;
+
     --lighter-color : #d4d4d4;
+    --text-color : #d4d4d4;
+    --off-accent : #d4d4d4;
+    --input-bg : #d4d4d4;
+
     --darker-color : #151515;
+    --bg-color : #151515;
     --toast-bg : #1e1e1e;
     --cards-bg : #232323;
+    --on-accent: #181818;
     --input-height: 72px;
     --input-width: 60vw;
     --button-speed: 0.8s;
@@ -21,7 +28,7 @@
 #box7 { grid-area: box7;}
 
 html {
-    background-color: var(--darker-color);
+    background-color: var(--bg-color);
 }
 
 header{
@@ -36,7 +43,7 @@ header{
 }
 
 #logo1 {
-    color: var(--lighter-color);
+    color: var(--text-color);
 }
 
 #logo2 {
@@ -66,7 +73,7 @@ ul {
 
 .nav-link {
     display: inline-block;
-    color: var(--lighter-color);
+    color: var(--text-color);
     text-decoration: none;
     font-family: 'Montserrat', sans-serif;
     font-size: 1.5rem;
@@ -104,7 +111,7 @@ ul {
     height: 28px;
     aspect-ratio: 1 / 1;
     padding: 5px;
-    stroke: var(--lighter-color);
+    stroke: var(--off-accent);
     color: var(--primary-color);
     transition: all 0.5s ease;
 }
@@ -117,7 +124,7 @@ ul {
 
 #sett-panel {
     position: fixed;
-    background-color: var(--darker-color);
+    background-color: var(--bg-color);
     height: 72vh;
     width: 50vw;
     top: 50%;
@@ -141,7 +148,7 @@ ul {
     font-family: 'Montserrat', sans-serif;
     font-weight: 500;
     font-size: 2.5rem;
-    color: var(--lighter-color);
+    color: var(--text-color);
 }
 
 #sett-h1::after {
@@ -154,7 +161,7 @@ ul {
 
 #sett-text {
     display: none;
-    color: var(--lighter-color);
+    color: var(--text-color);
     font-family: 'Montserrat', sans-serif;
     font-variant: small-caps;
     margin-left: 8px;
@@ -174,16 +181,16 @@ ul {
 
 #theme {
     font-family: 'Montserrat', sans-serif;
-    color: var(--lighter-color);
+    color: var(--text-color);
     font-size: 1.8rem;
 }
 
 #toggle-btn {
     cursor: pointer;
-    background-color: var(--darker-color);
+    background-color: var(--bg-color);
     height: 25px;
     width: 50px;
-    border: 1px solid var(--lighter-color);
+    border: 1px solid var(--off-accent);
     border-radius: 99px;
 }
 
@@ -191,7 +198,7 @@ ul {
     display: block;
     transform: translateX(-5px);
     cursor: pointer;
-    background-color: var(--lighter-color);
+    background-color: var(--off-accent);
     height: 100%;
     aspect-ratio: 1 / 1;
     border-radius: 999px;
@@ -230,7 +237,7 @@ ul {
     overflow: hidden;
     text-align: right;
     font-family: 'Montserrat', sans-serif;
-    color: var(--lighter-color);
+    color: var(--text-color);
     font-size: 3rem;
     margin: 0;
     font-weight: 400;
@@ -246,7 +253,7 @@ ul {
     align-items: center;
     justify-content: flex-start;
     background-image: 
-        linear-gradient(var(--darker-color),var(--darker-color)),
+        linear-gradient(var(--bg-color),var(--bg-color)),
         linear-gradient(45deg, var(--secondary-color),var(--tertiary-color), var(--primary-color));
     background-origin: border-box;
     background-clip: padding-box, border-box;
@@ -271,13 +278,14 @@ ul {
     grid-area: 1 / 1;   /* places both svg in same grid cell i.e. 1st row 1st column*/
     width: 55px;
     height: 55px;
-    color: var(--darker-color);
+    color: var(--on-accent);
     transition: opacity 0.25s ease, transform 0.25s ease;
 }
 
 #tick-svg {
     opacity: 0;
     transform : scale(0.5);
+    color: var(--on-accent);
 }
 
 @keyframes saved-ani {
@@ -343,7 +351,7 @@ ul {
     border-radius: 999px;
     height: 100%;
     min-width: 0;
-    background-color: var(--lighter-color);
+    background-color: var(--input-bg);
 }
 
 /* Chrome, Safari, Edge, Opera */
@@ -363,7 +371,6 @@ input[type="number"] {
     padding-left: 25px;
     flex: 1.2;
 }
-#amount::placeholder {color: black;}
 
 #category {
     padding-left: 25px;
@@ -396,7 +403,7 @@ input[type="number"] {
     align-items: center;
     justify-content: flex-start;
     font-family: 'Montserrat', sans-serif;
-    color: var(--lighter-color);
+    color: var(--text-color);
     font-size: 1.3rem;
     font-weight: 400;
     border-radius: 10px;
@@ -498,7 +505,7 @@ input[type="number"] {
         right: 0;
         height: 100vh;
         width: min(35vw, 100%);
-        background-color: var(--darker-color);
+        background-color: var(--bg-color);
         z-index: 10;
         border-left: 1px solid var(--primary-color);
         visibility: hidden;
