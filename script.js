@@ -3,6 +3,30 @@ const navbar = document.getElementById('navbar');
 const settBtn = document.getElementById('sett-btn');
 const settPanel = document.getElementById('sett-panel');
 const overlay = document.getElementById('overlay');
+const toggleBtn = document.getElementById('toggle-btn');
+const toggleRound = document.getElementById('toggle-round');
+const isPressed = toggleBtn.getAttribute('aria-pressed') === 'true';
+const addBtn = document.getElementById('add-button');
+const mainForm = document.getElementById('main-form');
+const logBtn = document.getElementById('log-btn');
+const amtInput = document.getElementById('amount');
+const category = document.getElementById('category');
+const dateInput = document.getElementById('date');
+const toast = document.getElementById('toast');
+const today = new Date();
+const year = today.getFullYear();
+const month = String(today.getMonth() + 1).padStart(2, '0');
+const day = String(today.getDate()).padStart(2, '0');
+
+dateInput.max = `${year}-${month}-${day}`;
+dateInput.value = `${year}-${month}-${day}`;
+
+function toggleForm() {
+    addBtn.classList.toggle('is-clicked');
+    mainForm.classList.toggle('appears');
+    const isExpanded = addBtn.getAttribute('aria-expanded') === 'true';
+    addBtn.setAttribute('aria-expanded', String(!isExpanded));
+}
 
 navBtn.addEventListener('click', function() {
     navbar.classList.add('open');
@@ -29,36 +53,11 @@ overlay.addEventListener('click', function () {
     document.body.style.overflow = "visible";
 });
 
-const toggleBtn = document.getElementById('toggle-btn');
-const toggleRound = document.getElementById('toggle-round');
-const isPressed = toggleBtn.getAttribute('aria-pressed') === 'true';
-
 toggleBtn.addEventListener("click", function() {
     toggleRound.classList.toggle('clicked');
     toggleBtn.setAttribute('aria-pressed', String(!isPressed));
+    document.documentElement.classList.toggle("light-mode");
 });
-
-const addBtn = document.getElementById('add-button');
-const mainForm = document.getElementById('main-form');
-const logBtn = document.getElementById('log-btn');
-const amtInput = document.getElementById('amount');
-const category = document.getElementById('category');
-const dateInput = document.getElementById('date');
-const toast = document.getElementById('toast');
-
-const today = new Date();
-const year = today.getFullYear();
-const month = String(today.getMonth() + 1).padStart(2, '0');
-const day = String(today.getDate()).padStart(2, '0');
-dateInput.max = `${year}-${month}-${day}`;
-dateInput.value = `${year}-${month}-${day}`;
-
-function toggleForm() {
-    addBtn.classList.toggle('is-clicked');
-    mainForm.classList.toggle('appears');
-    const isExpanded = addBtn.getAttribute('aria-expanded') === 'true';
-    addBtn.setAttribute('aria-expanded', String(!isExpanded));
-}
 
 addBtn.addEventListener('click', function() {
     toggleForm();
