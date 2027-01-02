@@ -16,9 +16,9 @@
 }
 
 html.light-mode {
-    --primary-color: #009e1a;
-    --primary-shadow: #009e1ab3;
-    --secondary-color: #009494;
+    --primary-color: #1fc23a;
+    --primary-shadow: #1fc23a80;
+    --secondary-color: #00b3b3;
     --tertiary-color: #8400ff;
     --text-color: #2b2b2b;
     --off-accent: #555555;
@@ -26,7 +26,9 @@ html.light-mode {
     --bg-color: #f4f4f4;
     --toast-bg: #dcdcdc;
     --cards-bg: #d4d4d4;
-    --on-accent: #181818;
+    --on-accent: #f4f4f4;
+
+    .nav-link {font-weight: 500;}
 }
 
 #box1 { grid-area: box1;}
@@ -143,7 +145,7 @@ ul {
     z-index: 10;
     border-radius: 25px;
     border: 1px solid var(--primary-color);
-    box-shadow: 0 0 12px var(--primary-color);
+    box-shadow: 0 0 12px var(--primary-shadow);
     opacity: 0;
     visibility: hidden;
     transition: all 0.5s ease;

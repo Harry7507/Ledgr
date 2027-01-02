@@ -6,6 +6,7 @@ const overlay = document.getElementById('overlay');
 const toggleBtn = document.getElementById('toggle-btn');
 const toggleRound = document.getElementById('toggle-round');
 const isPressed = toggleBtn.getAttribute('aria-pressed') === 'true';
+const currTheme = String(localStorage.getItem('theme'));
 const addBtn = document.getElementById('add-button');
 const mainForm = document.getElementById('main-form');
 const logBtn = document.getElementById('log-btn');
@@ -20,6 +21,12 @@ const day = String(today.getDate()).padStart(2, '0');
 
 dateInput.max = `${year}-${month}-${day}`;
 dateInput.value = `${year}-${month}-${day}`;
+
+function changeTheme() {
+    toggleRound.classList.toggle('clicked');
+    toggleBtn.setAttribute('aria-pressed', String(!isPressed));
+    document.documentElement.classList.toggle("light-mode");
+}
 
 function toggleForm() {
     addBtn.classList.toggle('is-clicked');
@@ -53,10 +60,11 @@ overlay.addEventListener('click', function () {
     document.body.style.overflow = "visible";
 });
 
+if (currTheme === 'light') {changeTheme();}
+
 toggleBtn.addEventListener("click", function() {
-    toggleRound.classList.toggle('clicked');
-    toggleBtn.setAttribute('aria-pressed', String(!isPressed));
-    document.documentElement.classList.toggle("light-mode");
+    changeTheme();
+    localStorage.setItem('theme', String(localStorage.getItem('theme')) === 'light' ? 'dark' : 'light');
 });
 
 addBtn.addEventListener('click', function() {
